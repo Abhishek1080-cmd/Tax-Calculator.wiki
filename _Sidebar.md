@@ -1,9 +1,9 @@
-[Home](https://github.com/Abhishek1080-cmd/Tax-Calculator/wiki)**Navigation**
+**Navigation**
 
-* Home
+* [Home](https://github.com/Abhishek1080-cmd/Tax-Calculator/wiki)
 
 * Members
 
-Abhishek1080-cmd
+[Abhishek1080-cmd](https://github.com/Abhishek1080-cmd)
 
 Jalen-Shi
