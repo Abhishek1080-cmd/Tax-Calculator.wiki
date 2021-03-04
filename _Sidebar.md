@@ -1,4 +1,4 @@
-**Navigation**
+[Home](https://github.com/Abhishek1080-cmd/Tax-Calculator/wiki)**Navigation**
 
 * Home
 
